@@ -1,450 +1,1515 @@
 <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Habitare & Co · Diseño de Interiores e Inmobiliaria en Barcelona</title>
+  <meta name="description" content="Inmobiliaria y estudio de diseño en Barcelona. Compramos, vendemos, hacemos home staging y transformamos tu hogar con un servicio 360° personalizado. Consulta gratuita." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
 
-<html class="scroll-smooth" lang="es"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Habitare &amp; Co | Real Estate Excellence</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&amp;family=Montserrat:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
-        tailwind.config = {
-          darkMode: "class",
-          theme: {
-            extend: {
-              "colors": {
-                      "primary-fixed": "#e5e2e1",
-                      "terracotta-stone": "#C1856E",
-                      "on-secondary-fixed-variant": "#693b28",
-                      "on-secondary-fixed": "#341103",
-                      "on-background": "#1a1c1c",
-                      "on-primary": "#ffffff",
-                      "on-primary-fixed-variant": "#474746",
-                      "secondary-fixed-dim": "#fab79e",
-                      "on-primary-fixed": "#1b1b1c",
-                      "on-surface-variant": "#444748",
-                      "on-secondary": "#ffffff",
-                      "outline": "#747878",
-                      "primary": "#040505",
-                      "on-tertiary-fixed": "#1a1c1a",
-                      "surface-container-low": "#f3f3f3",
-                      "on-tertiary-fixed-variant": "#464745",
-                      "on-secondary-container": "#794834",
-                      "surface-container-lowest": "#ffffff",
-                      "error": "#ba1a1a",
-                      "surface-variant": "#e2e2e2",
-                      "tertiary": "#030404",
-                      "tertiary-fixed-dim": "#c7c6c4",
-                      "surface-tint": "#5f5e5e",
-                      "inverse-primary": "#c8c6c5",
-                      "error-container": "#ffdad6",
-                      "surface-container": "#eeeeee",
-                      "outline-variant": "#c4c7c7",
-                      "primary-fixed-dim": "#c8c6c5",
-                      "charcoal": "#1E1E1E",
-                      "on-error-container": "#93000a",
-                      "on-error": "#ffffff",
-                      "bone-white": "#FAF9F6",
-                      "surface": "#f9f9f9",
-                      "inverse-on-surface": "#f1f1f1",
-                      "secondary-container": "#fdbaa0",
-                      "surface-container-high": "#e8e8e8",
-                      "on-tertiary": "#ffffff",
-                      "on-primary-container": "#878585",
-                      "background": "#f9f9f9",
-                      "primary-container": "#1e1e1e",
-                      "inverse-surface": "#2f3131",
-                      "tertiary-container": "#1d1e1d",
-                      "secondary": "#85513d",
-                      "surface-dim": "#dadada",
-                      "on-surface": "#1a1c1c",
-                      "tertiary-fixed": "#e3e2e0",
-                      "surface-container-highest": "#e2e2e2",
-                      "surface-bright": "#f9f9f9",
-                      "secondary-fixed": "#ffdbce",
-                      "warm-gray": "#F5F5F5",
-                      "on-tertiary-container": "#858683"
-              },
-              "borderRadius": {
-                      "DEFAULT": "0.25rem",
-                      "lg": "0.5rem",
-                      "xl": "0.75rem",
-                      "full": "9999px"
-              },
-              "spacing": {
-                      "max-width": "1440px",
-                      "margin-mobile": "20px",
-                      "base": "8px",
-                      "margin-desktop": "64px",
-                      "gutter": "24px"
-              },
-              "fontFamily": {
-                      "title-lg": [
-                              "Montserrat"
-                      ],
-                      "label-md": [
-                              "Montserrat"
-                      ],
-                      "headline-lg-mobile": [
-                              "EB Garamond"
-                      ],
-                      "display-lg": [
-                              "EB Garamond"
-                      ],
-                      "headline-md": [
-                              "EB Garamond"
-                      ],
-                      "caption": [
-                              "Montserrat"
-                      ],
-                      "headline-lg": [
-                              "EB Garamond"
-                      ],
-                      "body-md": [
-                              "Montserrat"
-                      ],
-                      "body-lg": [
-                              "Montserrat"
-                      ]
-              },
-              "fontSize": {
-                      "title-lg": [
-                              "20px",
-                              {
-                                      "lineHeight": "28px",
-                                      "letterSpacing": "0.05em",
-                                      "fontWeight": "600"
-                              }
-                      ],
-                      "label-md": [
-                              "12px",
-                              {
-                                      "lineHeight": "16px",
-                                      "letterSpacing": "0.1em",
-                                      "fontWeight": "600"
-                              }
-                      ],
-                      "headline-lg-mobile": [
-                              "36px",
-                              {
-                                      "lineHeight": "44px",
-                                      "fontWeight": "500"
-                              }
-                      ],
-                      "display-lg": [
-                              "64px",
-                              {
-                                      "lineHeight": "72px",
-                                      "letterSpacing": "-0.02em",
-                                      "fontWeight": "500"
-                              }
-                      ],
-                      "headline-md": [
-                              "32px",
-                              {
-                                      "lineHeight": "40px",
-                                      "fontWeight": "400"
-                              }
-                      ],
-                      "caption": [
-                              "11px",
-                              {
-                                      "lineHeight": "14px",
-                                      "fontWeight": "400"
-                              }
-                      ],
-                      "headline-lg": [
-                              "48px",
-                              {
-                                      "lineHeight": "56px",
-                                      "fontWeight": "500"
-                              }
-                      ],
-                      "body-md": [
-                              "16px",
-                              {
-                                      "lineHeight": "24px",
-                                      "fontWeight": "400"
-                              }
-                      ],
-                      "body-lg": [
-                              "18px",
-                              {
-                                      "lineHeight": "32px",
-                                      "fontWeight": "300"
-                              }
-                      ]
-              }
-      },
-          },
-        }
-    </script>
-<style>
-        body { background-color: #FAF9F6; color: #1E1E1E; }
-        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
-    </style>
+  <style>
+    /* ── Reset ─────────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: #FAF8F5; color: #1C1B19; overflow-x: hidden; }
+    img { display: block; max-width: 100%; }
+    a { text-decoration: none; color: inherit; }
+
+    /* ── Variables ──────────────────────────────────────────────── */
+    :root {
+      --primary:      #C4855A;
+      --primary-dark: #9E6440;
+      --primary-lt:   rgba(196,133,90,.1);
+      --sage:         #7A9587;
+      --sage-lt:      rgba(122,149,135,.12);
+      --dark:         #1C1B19;
+      --bg:           #FAF8F5;
+      --surface:      #FFFFFF;
+      --border:       #E8E4DF;
+      --text:         #3D3A36;
+      --muted:        #8C8780;
+      --radius:       6px;
+      --radius-lg:    12px;
+      --radius-xl:    20px;
+      --max-w:        1200px;
+      --ease:         cubic-bezier(.4,0,.2,1);
+      --t:            .38s;
+    }
+
+    /* ── Layout ─────────────────────────────────────────────────── */
+    .container { width: 100%; max-width: var(--max-w); margin-inline: auto; padding-inline: 48px; }
+    @media(max-width:768px){ .container{ padding-inline: 20px; } }
+
+    /* ── Buttons ─────────────────────────────────────────────────── */
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      height: 50px; padding: 0 28px;
+      border-radius: var(--radius);
+      font-family: 'Inter', sans-serif;
+      font-size: 13px; font-weight: 600;
+      letter-spacing: .07em; text-transform: uppercase;
+      cursor: pointer; border: none; transition: all var(--t) var(--ease);
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 10px 28px rgba(196,133,90,.35); }
+    .btn-outline { background: transparent; color: var(--dark); border: 1.5px solid var(--dark); }
+    .btn-outline:hover { background: var(--dark); color: #fff; }
+    .btn-outline-light { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,.6); }
+    .btn-outline-light:hover { background: rgba(255,255,255,.12); }
+    .btn-white { background: #fff; color: var(--primary); font-weight: 700; }
+    .btn-white:hover { background: var(--bg); transform: translateY(-2px); box-shadow: 0 10px 28px rgba(0,0,0,.15); }
+
+    /* ── Scroll reveal ──────────────────────────────────────────── */
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .7s var(--ease), transform .7s var(--ease);
+    }
+    [data-reveal="left"]  { transform: translateX(-36px); }
+    [data-reveal="right"] { transform: translateX(36px); }
+    [data-reveal="scale"] { transform: scale(.95); opacity: 0; }
+    [data-reveal].visible { opacity: 1; transform: none; }
+    [data-d="1"]{ transition-delay:.1s } [data-d="2"]{ transition-delay:.2s }
+    [data-d="3"]{ transition-delay:.3s } [data-d="4"]{ transition-delay:.4s }
+    [data-d="5"]{ transition-delay:.5s }
+
+    /* ── Section helpers ────────────────────────────────────────── */
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: 11px; font-weight: 600; letter-spacing: .12em;
+      text-transform: uppercase; color: var(--primary);
+      margin-bottom: 18px;
+    }
+    .eyebrow::before {
+      content: ''; display: block;
+      width: 28px; height: 1.5px; background: var(--primary);
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(30px, 3.5vw, 44px);
+      font-weight: 700; line-height: 1.2;
+      color: var(--dark);
+    }
+    .section-title em { font-style: italic; color: var(--primary); }
+    .section-sub {
+      font-size: 17px; line-height: 1.75;
+      color: var(--muted); max-width: 520px;
+      margin-top: 16px;
+    }
+
+    /* ════════════════════ NAV ════════════════════════════════════ */
+    .nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(250,248,245,.96);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      transition: box-shadow var(--t);
+    }
+    .nav.scrolled { box-shadow: 0 4px 28px rgba(0,0,0,.07); }
+    .nav-inner {
+      display: flex; align-items: center;
+      justify-content: space-between; height: 72px;
+    }
+    .nav-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px; font-weight: 700;
+      color: var(--dark); letter-spacing: -.01em;
+    }
+    .nav-logo span { color: var(--primary); }
+    .nav-links { display: flex; gap: 34px; list-style: none; }
+    .nav-links a {
+      font-size: 13px; font-weight: 500; color: var(--text);
+      position: relative; transition: color var(--t);
+    }
+    .nav-links a::after {
+      content: ''; position: absolute;
+      bottom: -3px; left: 0; width: 0; height: 1.5px;
+      background: var(--primary); transition: width var(--t);
+    }
+    .nav-links a:hover, .nav-links .active { color: var(--primary); }
+    .nav-links a:hover::after, .nav-links .active::after { width: 100%; }
+    .nav-actions { display: flex; align-items: center; gap: 12px; }
+    .nav-phone {
+      font-size: 13px; font-weight: 600; color: var(--text);
+      display: flex; align-items: center; gap: 6px;
+    }
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      cursor: pointer; padding: 4px;
+    }
+    .hamburger span { display: block; width: 22px; height: 1.5px; background: var(--dark); transition: var(--t); }
+    @media(max-width:900px){
+      .nav-links, .nav-phone { display: none; }
+      .hamburger { display: flex; }
+    }
+    .mobile-menu {
+      display: none; position: fixed;
+      top: 72px; left: 0; right: 0;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 20px; z-index: 99;
+      flex-direction: column;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a { padding: 13px 0; font-size: 15px; font-weight: 500; border-bottom: 1px solid var(--border); color: var(--text); }
+    .mobile-menu .btn { margin-top: 16px; width: 100%; justify-content: center; }
+
+    /* ════════════════════ HERO ═══════════════════════════════════ */
+    .hero {
+      position: relative; min-height: 100svh;
+      display: flex; align-items: center;
+      background: var(--dark); overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(105deg, rgba(28,27,25,.85) 0%, rgba(28,27,25,.55) 55%, rgba(196,133,90,.2) 100%),
+        url('assets/habitare-hero.jpg') center/cover no-repeat;
+      transform: scale(1.04);
+      transition: transform 7s ease-out;
+    }
+    .hero-bg.loaded { transform: scale(1); }
+    .hero-side-line {
+      position: absolute;
+      left: 48px; top: 50%; transform: translateY(-50%);
+      display: flex; flex-direction: column; align-items: center;
+      gap: 16px; z-index: 3;
+    }
+    .hero-side-line span {
+      writing-mode: vertical-lr;
+      font-size: 10px; letter-spacing: .15em; text-transform: uppercase;
+      color: rgba(255,255,255,.35); transform: rotate(180deg);
+    }
+    .hero-side-line::before, .hero-side-line::after {
+      content: ''; display: block;
+      width: 1px; height: 60px;
+      background: rgba(255,255,255,.2);
+    }
+    @media(max-width:768px){ .hero-side-line { display: none; } }
+
+    .hero-content {
+      position: relative; z-index: 2;
+      padding-top: 72px;
+      padding-block: 120px;
+      max-width: 700px;
+    }
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: 11px; font-weight: 600; letter-spacing: .14em;
+      text-transform: uppercase; color: var(--primary);
+      margin-bottom: 28px;
+    }
+    .hero-eyebrow::before {
+      content: ''; display: block;
+      width: 28px; height: 1.5px; background: var(--primary);
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(38px, 5.5vw, 64px);
+      font-weight: 700; line-height: 1.1;
+      color: #fff; margin-bottom: 24px;
+      letter-spacing: -.01em;
+    }
+    .hero h1 em { font-style: italic; color: var(--primary); }
+    .hero-sub {
+      font-size: clamp(16px, 1.8vw, 18px);
+      line-height: 1.75; color: rgba(255,255,255,.75);
+      max-width: 540px; margin-bottom: 40px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 64px; }
+    .hero-services {
+      display: flex; flex-wrap: wrap; gap: 10px;
+      padding-top: 36px;
+      border-top: 1px solid rgba(255,255,255,.12);
+    }
+    .hero-service-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 7px 14px;
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.15);
+      border-radius: 999px;
+      font-size: 12px; color: rgba(255,255,255,.7);
+    }
+    .hero-service-pill::before {
+      content: ''; width: 6px; height: 6px;
+      border-radius: 50%; background: var(--primary); flex-shrink: 0;
+    }
+    .hero-scroll-hint {
+      position: absolute; bottom: 36px; left: 50%;
+      transform: translateX(-50%); z-index: 2;
+      display: flex; flex-direction: column; align-items: center; gap: 10px;
+      color: rgba(255,255,255,.35); font-size: 10px; letter-spacing: .12em; text-transform: uppercase;
+    }
+    .scroll-line {
+      width: 1px; height: 48px;
+      background: linear-gradient(to bottom, transparent, rgba(255,255,255,.35));
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.3} }
+
+    /* ════════════════════ TRUST BAR ══════════════════════════════ */
+    .trust-bar { background: var(--surface); border-bottom: 1px solid var(--border); }
+    .trust-inner {
+      display: flex; align-items: center;
+      justify-content: center; flex-wrap: wrap;
+      gap: 0; padding: 0;
+    }
+    .trust-item {
+      display: flex; align-items: center; gap: 10px;
+      padding: 20px 40px;
+      border-right: 1px solid var(--border);
+      font-size: 13px; color: var(--muted);
+    }
+    .trust-item:last-child { border-right: none; }
+    .trust-icon { font-size: 18px; }
+    .trust-item strong { font-weight: 600; color: var(--dark); font-size: 14px; }
+    @media(max-width:768px){
+      .trust-item { padding: 16px 20px; border-right: none; border-bottom: 1px solid var(--border); width: 100%; }
+      .trust-item:last-child { border-bottom: none; }
+    }
+
+    /* ════════════════════ DIFERENCIAL ════════════════════════════ */
+    .diferencial { padding: 120px 0; background: var(--bg); }
+    .diferencial-inner {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 80px; align-items: center;
+    }
+    @media(max-width:900px){ .diferencial-inner { grid-template-columns: 1fr; gap: 48px; } }
+    .diferencial-visual {
+      position: relative;
+      height: 520px;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      background: linear-gradient(135deg, #c4a882 0%, #9e7a52 50%, #7a5a36 100%);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .diferencial-visual-inner { font-size: 120px; opacity: .15; }
+    .diferencial-badge {
+      position: absolute; bottom: 28px; left: 28px;
+      background: #fff; border-radius: var(--radius-lg);
+      padding: 16px 20px;
+      display: flex; align-items: center; gap: 14px;
+      box-shadow: 0 12px 36px rgba(0,0,0,.12);
+    }
+    .badge-icon {
+      width: 44px; height: 44px; border-radius: 50%;
+      background: var(--primary-lt);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px; flex-shrink: 0;
+    }
+    .badge-text strong { display: block; font-size: 14px; font-weight: 700; color: var(--dark); }
+    .badge-text span { font-size: 12px; color: var(--muted); }
+    .diferencial-card-float {
+      position: absolute; top: 28px; right: -20px;
+      background: var(--primary); border-radius: var(--radius-lg);
+      padding: 14px 20px; color: #fff;
+      box-shadow: 0 8px 24px rgba(196,133,90,.4);
+      font-size: 13px; font-weight: 600;
+    }
+    .diferencial-card-float span { display: block; font-size: 24px; font-weight: 700; line-height: 1; margin-bottom: 4px; }
+    @media(max-width:900px){ .diferencial-card-float { right: 0; } }
+    .diferencial-text { }
+    .diferencial-text .section-title { margin-bottom: 24px; }
+    .diferencial-text p { font-size: 16px; line-height: 1.8; color: var(--text); margin-bottom: 16px; }
+    .diferencial-checks { list-style: none; margin: 28px 0 36px; display: flex; flex-direction: column; gap: 14px; }
+    .diferencial-checks li {
+      display: flex; align-items: flex-start; gap: 12px;
+      font-size: 15px; color: var(--text);
+    }
+    .check-icon {
+      width: 22px; height: 22px; border-radius: 50%;
+      background: var(--primary-lt); flex-shrink: 0; margin-top: 1px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 11px; color: var(--primary); font-weight: 700;
+    }
+
+    /* ════════════════════ SERVICIOS ══════════════════════════════ */
+    .services { padding: 120px 0; background: var(--surface); }
+    .services-header { text-align: center; margin-bottom: 72px; }
+    .services-header .section-sub { margin-inline: auto; }
+    .services-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr);
+      gap: 2px; border-radius: var(--radius-xl);
+      overflow: hidden; border: 2px solid var(--border);
+    }
+    @media(max-width:768px){ .services-grid { grid-template-columns: 1fr; } }
+    .service-card {
+      padding: 52px 48px;
+      background: var(--bg);
+      position: relative; overflow: hidden;
+      transition: background var(--t), box-shadow var(--t);
+      cursor: pointer;
+    }
+    .service-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0; height: 3px;
+      background: var(--primary);
+      transform: scaleX(0); transform-origin: left;
+      transition: transform var(--t);
+    }
+    .service-card:hover { background: var(--surface); box-shadow: 0 0 0 1px var(--primary) inset; }
+    .service-card:hover::after { transform: scaleX(1); }
+    .service-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 56px; font-weight: 700;
+      color: var(--primary); opacity: .15;
+      line-height: 1; margin-bottom: 24px;
+      transition: opacity var(--t);
+    }
+    .service-card:hover .service-num { opacity: .4; }
+    .service-icon {
+      width: 52px; height: 52px;
+      border-radius: var(--radius);
+      background: var(--primary-lt);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px; margin-bottom: 20px;
+    }
+    .service-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px; font-weight: 700;
+      color: var(--dark); margin-bottom: 12px;
+    }
+    .service-card p { font-size: 15px; line-height: 1.75; color: var(--text); margin-bottom: 24px; }
+    .service-link {
+      display: inline-flex; align-items: center; gap: 7px;
+      font-size: 13px; font-weight: 600;
+      color: var(--primary); letter-spacing: .04em;
+      transition: gap var(--t);
+    }
+    .service-card:hover .service-link { gap: 12px; }
+
+    /* ════════════════════ PROCESO ════════════════════════════════ */
+    .process { padding: 120px 0; background: var(--bg); }
+    .process-inner {
+      display: grid; grid-template-columns: 1fr 1.3fr;
+      gap: 80px; align-items: start;
+    }
+    @media(max-width:900px){ .process-inner { grid-template-columns: 1fr; gap: 48px; } }
+    .process-text .section-title { margin-bottom: 20px; }
+    .process-text p { font-size: 16px; line-height: 1.8; color: var(--text); margin-bottom: 32px; }
+    .process-steps { display: flex; flex-direction: column; gap: 0; }
+    .process-step {
+      display: flex; gap: 24px;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
+      transition: padding var(--t);
+      cursor: default;
+    }
+    .process-step:first-child { padding-top: 0; }
+    .process-step:last-child { border-bottom: none; }
+    .process-step:hover { padding-left: 8px; }
+    .step-num-wrap {
+      display: flex; flex-direction: column; align-items: center; gap: 0;
+      flex-shrink: 0;
+    }
+    .step-circle {
+      width: 44px; height: 44px; border-radius: 50%;
+      border: 1.5px solid var(--primary);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 16px; font-weight: 700;
+      color: var(--primary); flex-shrink: 0;
+      transition: background var(--t), color var(--t);
+    }
+    .process-step:hover .step-circle { background: var(--primary); color: #fff; }
+    .step-content h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 18px; font-weight: 700;
+      color: var(--dark); margin-bottom: 8px; margin-top: 8px;
+    }
+    .step-content p { font-size: 14px; line-height: 1.7; color: var(--muted); }
+
+    /* ════════════════════ PORTFOLIO ══════════════════════════════ */
+    .portfolio { padding: 120px 0; background: var(--surface); }
+    .portfolio-header {
+      display: flex; align-items: flex-end;
+      justify-content: space-between; margin-bottom: 56px;
+    }
+    @media(max-width:600px){ .portfolio-header { flex-direction: column; align-items: flex-start; gap: 20px; } }
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: 260px 260px;
+      gap: 16px;
+    }
+    @media(max-width:768px){ .portfolio-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; } }
+    @media(max-width:480px){ .portfolio-grid { grid-template-columns: 1fr; } }
+    .portfolio-item {
+      position: relative; border-radius: var(--radius-lg);
+      overflow: hidden; cursor: pointer;
+      background: var(--border);
+    }
+    .portfolio-item:first-child { grid-row: span 2; }
+    .portfolio-item-bg {
+      width: 100%; height: 100%;
+      transition: transform .6s var(--ease);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 60px; color: rgba(255,255,255,.15);
+    }
+    .portfolio-item-bg.pi1 { background: linear-gradient(135deg, #c4a882 0%, #9e7a52 100%); min-height: 200px; }
+    .portfolio-item-bg.pi2 { background: linear-gradient(135deg, #7a9587 0%, #4d6b5e 100%); }
+    .portfolio-item-bg.pi3 { background: linear-gradient(135deg, #8b7355 0%, #5c4a35 100%); }
+    .portfolio-item-bg.pi4 { background: linear-gradient(135deg, #6b8fa3 0%, #3d6278 100%); }
+    .portfolio-item-bg.pi5 { background: linear-gradient(135deg, #b08d6a 0%, #7d5c3a 100%); }
+    .portfolio-item:hover .portfolio-item-bg { transform: scale(1.06); }
+    .portfolio-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(28,27,25,.75) 0%, transparent 60%);
+      opacity: 0; transition: opacity var(--t);
+      display: flex; align-items: flex-end; padding: 20px;
+    }
+    .portfolio-item:hover .portfolio-overlay { opacity: 1; }
+    .portfolio-label {
+      font-size: 14px; font-weight: 600; color: #fff;
+    }
+    .portfolio-label span { display: block; font-size: 12px; font-weight: 400; color: rgba(255,255,255,.7); }
+
+    /* ════════════════════ XENIA (WHO) ════════════════════════════ */
+    .xenia { padding: 120px 0; background: var(--dark); position: relative; overflow: hidden; }
+    .xenia::before {
+      content: '';
+      position: absolute; top: -100px; left: -100px;
+      width: 500px; height: 500px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(196,133,90,.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .xenia-inner {
+      display: grid; grid-template-columns: 1fr 1.1fr;
+      gap: 80px; align-items: center;
+    }
+    @media(max-width:900px){ .xenia-inner { grid-template-columns: 1fr; gap: 48px; } }
+    .xenia-photo {
+      position: relative;
+      height: 560px;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      background: linear-gradient(135deg, #8b7355 0%, #5c4a35 50%, #3d2e1e 100%);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 100px; opacity: .7;
+    }
+    .xenia-photo-label {
+      position: absolute; bottom: 24px; left: 24px;
+      background: rgba(250,248,245,.95);
+      border-radius: var(--radius);
+      padding: 12px 18px;
+      font-size: 14px; font-weight: 600; color: var(--dark);
+    }
+    .xenia-photo-label span { display: block; font-size: 12px; font-weight: 400; color: var(--muted); }
+    .xenia-content .eyebrow { color: var(--primary); }
+    .xenia-content .eyebrow::before { background: var(--primary); }
+    .xenia-content .section-title { color: #fff; margin-bottom: 24px; }
+    .xenia-content p { font-size: 16px; line-height: 1.85; color: rgba(255,255,255,.65); margin-bottom: 16px; }
+    .xenia-signature {
+      margin-top: 32px;
+      font-family: 'Playfair Display', serif;
+      font-size: 24px; font-style: italic;
+      color: var(--primary);
+    }
+    .xenia-signature span { display: block; font-size: 12px; font-style: normal; font-family: 'Inter', sans-serif; color: rgba(255,255,255,.45); letter-spacing: .08em; text-transform: uppercase; margin-top: 4px; }
+
+    /* ════════════════════ STAGING CTA ════════════════════════════ */
+    .staging-cta {
+      padding: 100px 0;
+      background: linear-gradient(105deg, #1c1b19 0%, #2d2b26 50%, rgba(196,133,90,.15) 100%);
+      position: relative; overflow: hidden;
+    }
+    .staging-cta::after {
+      content: 'HOME\ASTAGING';
+      position: absolute;
+      right: -40px; top: 50%; transform: translateY(-50%);
+      font-family: 'Playfair Display', serif;
+      font-size: 180px; font-weight: 700;
+      color: rgba(255,255,255,.03);
+      line-height: 1; white-space: nowrap;
+      pointer-events: none;
+      white-space: pre;
+    }
+    .staging-inner {
+      display: grid; grid-template-columns: 1.2fr 1fr;
+      gap: 80px; align-items: center; position: relative; z-index: 1;
+    }
+    @media(max-width:900px){ .staging-inner { grid-template-columns: 1fr; gap: 40px; } }
+    .staging-inner h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(30px, 3.5vw, 44px);
+      font-weight: 700; color: #fff;
+      line-height: 1.2; margin-bottom: 20px;
+    }
+    .staging-inner h2 em { font-style: italic; color: var(--primary); }
+    .staging-inner p { font-size: 16px; line-height: 1.8; color: rgba(255,255,255,.65); margin-bottom: 32px; }
+    .staging-stats {
+      display: flex; gap: 32px; flex-wrap: wrap;
+    }
+    .staging-stat strong {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: 36px; font-weight: 700;
+      color: var(--primary);
+    }
+    .staging-stat span { font-size: 13px; color: rgba(255,255,255,.5); }
+    .staging-visual {
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: var(--radius-xl);
+      padding: 36px;
+    }
+    .staging-visual h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 18px; font-weight: 600;
+      color: #fff; margin-bottom: 20px;
+    }
+    .staging-list { list-style: none; display: flex; flex-direction: column; gap: 14px; margin-bottom: 28px; }
+    .staging-list li {
+      display: flex; align-items: center; gap: 10px;
+      font-size: 14px; color: rgba(255,255,255,.65);
+    }
+    .staging-list li::before {
+      content: '✓'; width: 20px; height: 20px;
+      border-radius: 50%; background: rgba(196,133,90,.2);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 10px; font-weight: 700; color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    /* ════════════════════ TESTIMONIOS ════════════════════════════ */
+    .testimonials { padding: 120px 0; background: var(--bg); }
+    .testimonials-header { text-align: center; margin-bottom: 72px; }
+    .testimonials-header .section-sub { margin-inline: auto; }
+    .t-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    @media(max-width:900px){ .t-grid { grid-template-columns: 1fr; max-width: 520px; margin-inline: auto; } }
+    .t-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      transition: box-shadow var(--t), transform var(--t);
+      position: relative;
+    }
+    .t-card:hover { box-shadow: 0 16px 48px rgba(0,0,0,.07); transform: translateY(-4px); }
+    .t-quote {
+      font-family: 'Playfair Display', serif;
+      font-size: 48px; line-height: 1;
+      color: var(--primary); opacity: .25;
+      margin-bottom: 8px;
+    }
+    .t-card p {
+      font-size: 15px; line-height: 1.8;
+      color: var(--text); font-style: italic;
+      margin-bottom: 24px;
+    }
+    .t-stars { display: flex; gap: 3px; margin-bottom: 20px; }
+    .t-star { color: var(--primary); font-size: 14px; }
+    .t-author {
+      display: flex; align-items: center; gap: 12px;
+      padding-top: 20px; border-top: 1px solid var(--border);
+    }
+    .t-avatar {
+      width: 42px; height: 42px; border-radius: 50%;
+      background: var(--primary);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 16px; font-weight: 700; color: #fff;
+      flex-shrink: 0;
+    }
+    .t-info strong { display: block; font-size: 14px; font-weight: 600; color: var(--dark); }
+    .t-info span { font-size: 12px; color: var(--muted); }
+
+    /* ════════════════════ FAQ ════════════════════════════════════ */
+    .faq { padding: 120px 0; background: var(--surface); }
+    .faq-inner {
+      display: grid; grid-template-columns: 1fr 1.3fr;
+      gap: 80px; align-items: start;
+    }
+    @media(max-width:900px){ .faq-inner { grid-template-columns: 1fr; gap: 48px; } }
+    .faq-side .section-title { margin-bottom: 20px; }
+    .faq-side p { font-size: 16px; line-height: 1.8; color: var(--text); margin-bottom: 32px; }
+    .faq-list { display: flex; flex-direction: column; gap: 4px; }
+    .faq-item {
+      border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .faq-q {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 20px 24px;
+      font-size: 15px; font-weight: 600; color: var(--dark);
+      cursor: pointer; user-select: none;
+      transition: background var(--t), color var(--t);
+      gap: 12px;
+    }
+    .faq-q:hover { background: var(--bg); color: var(--primary); }
+    .faq-item.open .faq-q { background: var(--bg); color: var(--primary); }
+    .faq-arrow {
+      width: 24px; height: 24px; flex-shrink: 0;
+      border-radius: 50%; border: 1.5px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 12px; transition: transform var(--t), background var(--t), border-color var(--t);
+    }
+    .faq-item.open .faq-arrow { transform: rotate(180deg); background: var(--primary); border-color: var(--primary); color: #fff; }
+    .faq-a {
+      max-height: 0; overflow: hidden;
+      transition: max-height .4s var(--ease), padding .4s var(--ease);
+    }
+    .faq-item.open .faq-a { max-height: 400px; }
+    .faq-a-inner {
+      padding: 0 24px 20px;
+      font-size: 14px; line-height: 1.75; color: var(--muted);
+    }
+
+    /* ════════════════════ LEAD MAGNET ════════════════════════════ */
+    .lead { padding: 120px 0; background: var(--bg); }
+    .lead-inner {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 80px; align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 64px;
+      overflow: hidden; position: relative;
+    }
+    @media(max-width:900px){ .lead-inner { grid-template-columns: 1fr; gap: 40px; padding: 36px 24px; } }
+    .lead-inner::before {
+      content: '';
+      position: absolute; top: -80px; right: -80px;
+      width: 280px; height: 280px; border-radius: 50%;
+      background: radial-gradient(circle, var(--primary-lt) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .lead-left .section-title { margin-bottom: 16px; }
+    .lead-left p { font-size: 15px; line-height: 1.8; color: var(--text); margin-bottom: 20px; }
+    .lead-bullets { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .lead-bullets li {
+      display: flex; align-items: center; gap: 10px;
+      font-size: 14px; color: var(--text);
+    }
+    .lead-bullets li::before {
+      content: ''; width: 18px; height: 18px; border-radius: 50%;
+      background: var(--primary-lt); flex-shrink: 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8l3.5 3.5L13 4.5' stroke='%23C4855A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E");
+      background-repeat: no-repeat; background-position: center; background-size: 13px;
+    }
+    .lead-form { position: relative; z-index: 1; }
+    .lead-form h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px; font-weight: 700;
+      color: var(--dark); margin-bottom: 6px;
+    }
+    .lead-form p { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    .form-field { margin-bottom: 16px; }
+    .form-field label { display: block; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 7px; }
+    .form-field input, .form-field select, .form-field textarea {
+      width: 100%; padding: 0 14px; height: 46px;
+      border: 1.5px solid var(--border); border-radius: var(--radius);
+      font-family: 'Inter', sans-serif; font-size: 14px;
+      color: var(--dark); background: var(--bg);
+      outline: none; transition: border-color var(--t);
+    }
+    .form-field input:focus, .form-field select:focus, .form-field textarea:focus { border-color: var(--primary); }
+    .form-field select { cursor: pointer; }
+    .form-field textarea { height: auto; padding: 12px 14px; resize: vertical; }
+    .lead-form .btn { width: 100%; justify-content: center; height: 50px; margin-top: 4px; }
+    .form-disclaimer { font-size: 11px; color: var(--muted); margin-top: 10px; text-align: center; }
+
+    /* ════════════════════ CTA FINAL ══════════════════════════════ */
+    .cta-final {
+      padding: 140px 0; text-align: center;
+      background: linear-gradient(135deg, #1c1b19 0%, #2d2218 60%, rgba(196,133,90,.15) 100%);
+      position: relative; overflow: hidden;
+    }
+    .cta-final::before {
+      content: '';
+      position: absolute; bottom: -100px; left: 50%; transform: translateX(-50%);
+      width: 800px; height: 400px; border-radius: 50%;
+      background: radial-gradient(ellipse, rgba(196,133,90,.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .cta-final-content { position: relative; z-index: 1; }
+    .cta-final h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(36px, 5vw, 58px);
+      font-weight: 700; color: #fff;
+      line-height: 1.15; margin-bottom: 20px;
+    }
+    .cta-final h2 em { font-style: italic; color: var(--primary); }
+    .cta-final p {
+      font-size: 18px; line-height: 1.75;
+      color: rgba(255,255,255,.65); margin-bottom: 44px;
+      max-width: 520px; margin-inline: auto;
+    }
+    .cta-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px; }
+    .cta-note { font-size: 13px; color: rgba(255,255,255,.35); }
+
+    /* ════════════════════ FOOTER ══════════════════════════════════ */
+    .footer {
+      background: #111110; color: rgba(255,255,255,.45);
+      padding: 60px 0 32px;
+    }
+    .footer-top {
+      display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 48px; margin-bottom: 48px;
+    }
+    @media(max-width:900px){ .footer-top { grid-template-columns: 1fr 1fr; gap: 32px; } }
+    @media(max-width:560px){ .footer-top { grid-template-columns: 1fr; } }
+    .footer-brand .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px; font-weight: 700; color: #fff;
+      margin-bottom: 14px;
+    }
+    .footer-brand .footer-logo span { color: var(--primary); }
+    .footer-brand p { font-size: 14px; line-height: 1.7; color: rgba(255,255,255,.4); max-width: 240px; margin-bottom: 20px; }
+    .footer-social { display: flex; gap: 10px; }
+    .social-btn {
+      width: 36px; height: 36px; border-radius: 50%;
+      border: 1px solid rgba(255,255,255,.12);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 15px; color: rgba(255,255,255,.5);
+      transition: all var(--t);
+    }
+    .social-btn:hover { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .footer-col h5 {
+      font-size: 12px; font-weight: 600; letter-spacing: .1em;
+      text-transform: uppercase; color: rgba(255,255,255,.6);
+      margin-bottom: 16px;
+    }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul li a { font-size: 14px; color: rgba(255,255,255,.4); transition: color var(--t); }
+    .footer-col ul li a:hover { color: var(--primary); }
+    .footer-contact li { font-size: 14px; color: rgba(255,255,255,.4); }
+    .footer-bottom {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 12px;
+      padding-top: 28px; border-top: 1px solid rgba(255,255,255,.06);
+      font-size: 12px;
+    }
+
+    /* ════════════════════ WHATSAPP FLOAT ═════════════════════════ */
+    .whatsapp-float {
+      position: fixed; bottom: 28px; right: 28px; z-index: 200;
+      width: 56px; height: 56px; border-radius: 50%;
+      background: #25D366;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 26px;
+      box-shadow: 0 8px 28px rgba(37,211,102,.4);
+      transition: transform var(--t), box-shadow var(--t);
+      cursor: pointer;
+    }
+    .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 12px 36px rgba(37,211,102,.55); }
+    .whatsapp-pulse {
+      position: absolute; inset: -4px; border-radius: 50%;
+      background: rgba(37,211,102,.3);
+      animation: wpulse 2.2s ease-out infinite;
+    }
+    @keyframes wpulse {
+      0% { transform: scale(1); opacity: .6; }
+      100% { transform: scale(1.5); opacity: 0; }
+    }
+
+    /* ── Responsive misc ─────────────────────────────────────────── */
+    @media(max-width:768px){
+      .diferencial, .services, .process, .portfolio, .xenia,
+      .staging-cta, .testimonials, .faq, .lead, .cta-final { padding: 72px 0; }
+      .services-grid { border-radius: var(--radius-lg); }
+      .service-card { padding: 36px 28px; }
+    }
+  </style>
 </head>
-<body class="bg-bone-white text-charcoal font-body-md antialiased overflow-x-hidden selection:bg-terracotta-stone/20 selection:text-charcoal">
-<!-- TopNavBar -->
-<nav aria-label="Main Navigation" class="bg-bone-white sticky top-0 z-50 border-b border-charcoal/10 transition-transform scale-100 w-full">
-<div class="flex justify-between items-center w-full px-margin-desktop py-6 max-w-max-width mx-auto">
-<a class="font-title-lg text-title-lg tracking-[0.2em] text-primary" href="#">HABITARE &amp; CO</a>
-<div class="hidden md:flex gap-8 items-center">
-<a class="font-label-md text-label-md tracking-widest uppercase text-on-surface-variant hover:text-terracotta-stone transition-all duration-300" href="#">PROPERTIES</a>
-<a aria-current="page" class="font-label-md text-label-md tracking-widest uppercase text-terracotta-stone font-semibold border-b border-terracotta-stone pb-1" href="#">SERVICES</a>
-<a class="font-label-md text-label-md tracking-widest uppercase text-on-surface-variant hover:text-terracotta-stone transition-all duration-300" href="#">INVESTMENT</a>
-<a class="font-label-md text-label-md tracking-widest uppercase text-on-surface-variant hover:text-terracotta-stone transition-all duration-300" href="#">ABOUT</a>
-</div>
-<div class="hidden md:flex items-center gap-6">
-<a class="font-label-md text-label-md tracking-widest uppercase text-on-primary bg-primary px-6 py-3 hover:bg-terracotta-stone transition-all duration-300" href="#assessment">SELL YOUR PROPERTY</a>
-</div>
-<button aria-label="Menu" class="md:hidden text-primary p-2">
-<span class="material-symbols-outlined">menu</span>
-</button>
-</div>
-</nav>
-<!-- Hero Section -->
-<section class="relative w-full max-w-max-width mx-auto px-margin-desktop py-24 lg:py-32 flex flex-col lg:flex-row items-center gap-16 min-h-[921px]">
-<div class="w-full lg:w-5/12 flex flex-col gap-8 z-10">
-<h1 class="font-display-lg text-display-lg text-primary">Tu propiedad merece una estrategia de venta moderna.</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">Combinamos marketing premium, compradores cualificados y tecnología inteligente para vender propiedades exclusivas en Barcelona.</p>
-<div class="flex flex-col sm:flex-row gap-4 mt-4">
-<a class="bg-charcoal text-on-primary px-8 py-4 font-label-md text-label-md tracking-widest uppercase hover:bg-terracotta-stone transition-colors duration-300 text-center" href="#assessment">Solicitar valoración gratuita</a>
-<a class="border border-charcoal text-charcoal px-8 py-4 font-label-md text-label-md tracking-widest uppercase hover:bg-surface-container-high transition-colors duration-300 text-center" href="#">Hablar con un asesor</a>
-</div>
-</div>
-<div class="w-full lg:w-7/12 relative h-[600px] bg-warm-gray flex justify-center items-center overflow-hidden">
-<!-- Background luxury image -->
-<img alt="Luxury Barcelona apartment living room with warm light, minimalist furniture, and elegant design details." class="absolute inset-0 w-full h-full object-cover opacity-80 mix-blend-multiply" data-alt="A highly detailed photograph of a luxurious, minimalist living room in a high-end Barcelona apartment. Sunlight streams through large windows, casting soft shadows on warm oak floors. The decor features bespoke designer furniture in neutral tones, accented by subtle terracotta details. The overall aesthetic is editorial, sophisticated, and perfectly clean, reflecting modern European luxury real estate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYDi0HMkmkKXzRvcdtm3CSf_L59x42jOVj02xhYTq_YRqb0p3gLKJW0PQoI60wmx_Mv_s0lPBOA4UQ9GtY2j17dQAUjRQ0ZQEd092aQ4g-NSmMkinscGIW2W7qO6sxJDctnLP3e_1rCF2YCKycopD2uayc2F9IcVGJoq34LFpGO8JxgaqcwYkvEl6kHkKd3B3MqnvUAVOuGWc3zhAoAjJ8Fzx7Nysb3hV4afd0OfLZJHp0lv_hV5bceLzsMVWIP-V_lN6VtVNuktE"/>
-<!-- Tech Mockup Overlay -->
-<div class="relative z-10 bg-white/90 backdrop-blur-md border border-white/20 p-6 shadow-[0_20px_40px_rgba(30,30,30,0.05)] max-w-sm w-full translate-y-8 translate-x-8 lg:translate-x-16">
-<div class="flex items-center gap-3 mb-6 pb-4 border-b border-charcoal/10">
-<span class="material-symbols-outlined text-terracotta-stone">insights</span>
-<span class="font-label-md text-label-md tracking-widest uppercase text-charcoal">Lead Dashboard</span>
-</div>
-<div class="space-y-4">
-<div class="flex justify-between items-center">
-<span class="font-body-md text-body-md text-on-surface-variant">Vistas Inmueble</span>
-<span class="font-title-lg text-title-lg text-charcoal">1,240</span>
-</div>
-<div class="flex justify-between items-center">
-<span class="font-body-md text-body-md text-on-surface-variant">Interesados Cualificados</span>
-<span class="font-title-lg text-title-lg text-charcoal">14</span>
-</div>
-<div class="flex items-center gap-2 mt-4 pt-4 border-t border-charcoal/10">
-<span class="material-symbols-outlined text-green-600 text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
-<span class="font-caption text-caption text-charcoal tracking-widest uppercase">WhatsApp Follow-up Sent</span>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Benefits Section -->
-<section class="w-full bg-warm-gray py-32 border-t border-charcoal/5">
-<div class="max-w-max-width mx-auto px-margin-desktop">
-<div class="mb-20 max-w-2xl">
-<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Por qué los propietarios nos eligen</h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant">Un enfoque curado donde cada detalle importa, diseñado para maximizar el valor y minimizar la fricción.</p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-gutter gap-y-16">
-<!-- Benefit Card 1 -->
-<div class="group border-b border-charcoal/10 pb-8 hover:border-terracotta-stone transition-colors duration-300">
-<span class="material-symbols-outlined text-terracotta-stone mb-6 text-3xl">trending_up</span>
-<h3 class="font-title-lg text-title-lg text-primary mb-3">Valoración estratégica</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Análisis profundo del mercado local para establecer el precio óptimo.</p>
-</div>
-<!-- Benefit Card 2 -->
-<div class="group border-b border-charcoal/10 pb-8 hover:border-terracotta-stone transition-colors duration-300">
-<span class="material-symbols-outlined text-terracotta-stone mb-6 text-3xl">visibility</span>
-<h3 class="font-title-lg text-title-lg text-primary mb-3">Máxima visibilidad</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Posicionamiento en portales exclusivos y redes internacionales.</p>
-</div>
-<!-- Benefit Card 3 -->
-<div class="group border-b border-charcoal/10 pb-8 hover:border-terracotta-stone transition-colors duration-300">
-<span class="material-symbols-outlined text-terracotta-stone mb-6 text-3xl">how_to_reg</span>
-<h3 class="font-title-lg text-title-lg text-primary mb-3">Compradores cualificados</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Acceso directo a una base de datos de inversores pre-aprobados.</p>
-</div>
-<!-- Benefit Card 4 -->
-<div class="group border-b border-charcoal/10 pb-8 hover:border-terracotta-stone transition-colors duration-300">
-<span class="material-symbols-outlined text-terracotta-stone mb-6 text-3xl">camera_alt</span>
-<h3 class="font-title-lg text-title-lg text-primary mb-3">Marketing inmobiliario</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Fotografía editorial y presentaciones de grado arquitectónico.</p>
-</div>
-<!-- Benefit Card 5 -->
-<div class="group border-b border-charcoal/10 pb-8 hover:border-terracotta-stone transition-colors duration-300">
-<span class="material-symbols-outlined text-terracotta-stone mb-6 text-3xl">support_agent</span>
-<h3 class="font-title-lg text-title-lg text-primary mb-3">Atención personalizada</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Un único punto de contacto, disponible en todo momento.</p>
-</div>
-<!-- Benefit Card 6 -->
-<div class="group border-b border-charcoal/10 pb-8 hover:border-terracotta-stone transition-colors duration-300">
-<span class="material-symbols-outlined text-terracotta-stone mb-6 text-3xl">filter_alt</span>
-<h3 class="font-title-lg text-title-lg text-primary mb-3">Filtrado estricto</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Evitamos visitas innecesarias filtrando intenciones reales.</p>
-</div>
-<!-- Benefit Card 7 -->
-<div class="group border-b border-charcoal/10 pb-8 hover:border-terracotta-stone transition-colors duration-300">
-<span class="material-symbols-outlined text-terracotta-stone mb-6 text-3xl">update</span>
-<h3 class="font-title-lg text-title-lg text-primary mb-3">Seguimiento rápido</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Reportes en tiempo real sobre el estado de la venta.</p>
-</div>
-<!-- Benefit Card 8 -->
-<div class="group border-b border-charcoal/10 pb-8 hover:border-terracotta-stone transition-colors duration-300">
-<span class="material-symbols-outlined text-terracotta-stone mb-6 text-3xl">handshake</span>
-<h3 class="font-title-lg text-title-lg text-primary mb-3">Acompañamiento integral</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Gestión legal y notarial de principio a fin, sin estrés.</p>
-</div>
-</div>
-</div>
-</section>
-<!-- Differentiation Section -->
-<section class="w-full max-w-max-width mx-auto px-margin-desktop py-32">
-<div class="text-center mb-24">
-<h2 class="font-headline-lg text-headline-lg text-primary mb-4">El Nuevo Estándar</h2>
-<p class="font-label-md text-label-md tracking-widest uppercase text-terracotta-stone">Boutique vs Tradicional</p>
-</div>
-<div class="flex flex-col md:flex-row gap-16 lg:gap-32 justify-center max-w-5xl mx-auto">
-<!-- Traditional List -->
-<div class="w-full md:w-1/2 opacity-60">
-<h3 class="font-title-lg text-title-lg text-primary border-b border-charcoal/20 pb-4 mb-8">Agencia Tradicional</h3>
-<ul class="space-y-6">
-<li class="flex items-start gap-4">
-<span class="material-symbols-outlined text-outline mt-1">close</span>
-<p class="font-body-md text-body-md text-on-surface-variant">Fricción y demora constante en las comunicaciones y visitas.</p>
-</li>
-<li class="flex items-start gap-4">
-<span class="material-symbols-outlined text-outline mt-1">close</span>
-<p class="font-body-md text-body-md text-on-surface-variant">Presentación genérica que devalúa el inmueble ante compradores.</p>
-</li>
-<li class="flex items-start gap-4">
-<span class="material-symbols-outlined text-outline mt-1">close</span>
-<p class="font-body-md text-body-md text-on-surface-variant">Enfoque masivo sin calificación previa de los interesados.</p>
-</li>
-</ul>
-</div>
-<!-- Boutique List -->
-<div class="w-full md:w-1/2">
-<h3 class="font-title-lg text-title-lg text-primary border-b border-charcoal pb-4 mb-8">Modern Boutique</h3>
-<ul class="space-y-6">
-<li class="flex items-start gap-4">
-<span class="material-symbols-outlined text-terracotta-stone mt-1">check</span>
-<p class="font-body-md text-body-md text-primary font-medium">Eficiencia extrema y rapidez mediante flujos de trabajo optimizados.</p>
-</li>
-<li class="flex items-start gap-4">
-<span class="material-symbols-outlined text-terracotta-stone mt-1">check</span>
-<p class="font-body-md text-body-md text-primary font-medium">Marketing de lujo editorial que posiciona la propiedad en su máximo valor.</p>
-</li>
-<li class="flex items-start gap-4">
-<span class="material-symbols-outlined text-terracotta-stone mt-1">check</span>
-<p class="font-body-md text-body-md text-primary font-medium">Tecnología inteligente para seguimiento y filtrado preciso de compradores.</p>
-</li>
-</ul>
-</div>
-</div>
-</section>
-<!-- Form Section -->
-<section class="w-full bg-surface-container-high py-32 border-y border-charcoal/10 relative overflow-hidden" id="assessment">
-<!-- Abstract gradient background element -->
-<div class="absolute inset-0 bg-gradient-to-br from-warm-gray via-surface-container-high to-tertiary-fixed-dim opacity-50"></div>
-<div class="max-w-2xl mx-auto px-margin-mobile md:px-0 relative z-10">
-<div class="text-center mb-16">
-<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Descubre el valor real de tu propiedad</h2>
-<p class="font-body-md text-body-md text-on-surface-variant">Completa los detalles y recibe una respuesta personalizada en menos de 15 minutos.</p>
-</div>
-<form class="bg-bone-white p-12 shadow-[0_40px_80px_rgba(30,30,30,0.03)] border border-charcoal/5">
-<div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-10">
-<div class="relative group">
-<label class="block font-caption text-caption uppercase tracking-widest text-on-surface-variant mb-2" for="zona">Zona en Barcelona</label>
-<input class="w-full bg-transparent border-0 border-b border-charcoal/20 focus:border-terracotta-stone focus:ring-0 px-0 py-2 font-body-md text-body-md text-primary transition-colors" id="zona" name="zona" placeholder="Ej. Eixample, Sarrià" type="text"/>
-</div>
-<div class="relative group">
-<label class="block font-caption text-caption uppercase tracking-widest text-on-surface-variant mb-2" for="tipo">Tipo de Vivienda</label>
-<select class="w-full bg-transparent border-0 border-b border-charcoal/20 focus:border-terracotta-stone focus:ring-0 px-0 py-2 font-body-md text-body-md text-primary transition-colors" id="tipo" name="tipo">
-<option value="">Seleccionar...</option>
-<option value="piso">Piso / Apartamento</option>
-<option value="atico">Ático</option>
-<option value="casa">Casa / Chalet</option>
-</select>
-</div>
-<div class="relative group">
-<label class="block font-caption text-caption uppercase tracking-widest text-on-surface-variant mb-2" for="metros">Metros Cuadrados</label>
-<input class="w-full bg-transparent border-0 border-b border-charcoal/20 focus:border-terracotta-stone focus:ring-0 px-0 py-2 font-body-md text-body-md text-primary transition-colors" id="metros" name="metros" placeholder="Ej. 120" type="number"/>
-</div>
-<div class="relative group">
-<label class="block font-caption text-caption uppercase tracking-widest text-on-surface-variant mb-2" for="estado">Estado</label>
-<select class="w-full bg-transparent border-0 border-b border-charcoal/20 focus:border-terracotta-stone focus:ring-0 px-0 py-2 font-body-md text-body-md text-primary transition-colors" id="estado" name="estado">
-<option value="">Seleccionar...</option>
-<option value="reformado">Totalmente reformado</option>
-<option value="buen-estado">Buen estado</option>
-<option value="a-reformar">A reformar</option>
-</select>
-</div>
-<div class="relative group md:col-span-2 mt-6">
-<label class="block font-caption text-caption uppercase tracking-widest text-on-surface-variant mb-2" for="nombre">Nombre y Apellido</label>
-<input class="w-full bg-transparent border-0 border-b border-charcoal/20 focus:border-terracotta-stone focus:ring-0 px-0 py-2 font-body-md text-body-md text-primary transition-colors" id="nombre" name="nombre" type="text"/>
-</div>
-<div class="relative group">
-<label class="block font-caption text-caption uppercase tracking-widest text-on-surface-variant mb-2" for="telefono">Teléfono</label>
-<input class="w-full bg-transparent border-0 border-b border-charcoal/20 focus:border-terracotta-stone focus:ring-0 px-0 py-2 font-body-md text-body-md text-primary transition-colors" id="telefono" name="telefono" type="tel"/>
-</div>
-<div class="relative group">
-<label class="block font-caption text-caption uppercase tracking-widest text-on-surface-variant mb-2" for="email">Email</label>
-<input class="w-full bg-transparent border-0 border-b border-charcoal/20 focus:border-terracotta-stone focus:ring-0 px-0 py-2 font-body-md text-body-md text-primary transition-colors" id="email" name="email" type="email"/>
-</div>
-</div>
-<div class="mt-12 flex justify-center">
-<button class="w-full bg-charcoal text-on-primary px-8 py-4 font-label-md text-label-md tracking-widest uppercase hover:bg-terracotta-stone transition-colors duration-300 text-center" type="button">Solicitar Valoración</button>
-</div>
-</form>
-</div>
-</section>
-<!-- Testimonials Section -->
-<section class="w-full max-w-max-width mx-auto px-margin-desktop py-32">
-<h2 class="font-headline-lg text-headline-lg text-primary text-center mb-24">La confianza de nuestros clientes</h2>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-16 lg:gap-24">
-<div class="flex flex-col gap-6">
-<span class="material-symbols-outlined text-terracotta-stone text-4xl" style="font-variation-settings: 'FILL' 1;">format_quote</span>
-<p class="font-body-lg text-body-lg text-primary italic">"Vender mi ático en el Eixample parecía complejo, pero el enfoque de Habitare fue revolucionario. Las fotos parecían de revista y el comprador apareció en dos semanas, perfectamente filtrado. Eficiencia pura."</p>
-<div class="pt-4 border-t border-charcoal/10">
-<p class="font-title-lg text-title-lg text-primary text-sm">Clara V.</p>
-<p class="font-caption text-caption uppercase tracking-widest text-on-surface-variant">Propietaria, Eixample Dret</p>
-</div>
-</div>
-<div class="flex flex-col gap-6">
-<span class="material-symbols-outlined text-terracotta-stone text-4xl" style="font-variation-settings: 'FILL' 1;">format_quote</span>
-<p class="font-body-lg text-body-lg text-primary italic">"Lo que más valoré fue la discreción y el seguimiento continuo. Nunca tuve que preguntar cómo iba la venta; me actualizaban proactivamente vía WhatsApp con métricas claras. Un servicio de alto nivel."</p>
-<div class="pt-4 border-t border-charcoal/10">
-<p class="font-title-lg text-title-lg text-primary text-sm">Marc T.</p>
-<p class="font-caption text-caption uppercase tracking-widest text-on-surface-variant">Inversor, Sarrià</p>
-</div>
-</div>
-</div>
-</section>
-<!-- Final CTA -->
-<section class="w-full bg-charcoal py-32 text-center px-margin-desktop">
-<div class="max-w-3xl mx-auto flex flex-col items-center">
-<h2 class="font-headline-lg text-headline-lg text-on-primary mb-6">Vender una propiedad premium requiere una estrategia diferente.</h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant text-bone-white/70 mb-12">Agenda una valoración gratuita y descubre cómo maximizar el potencial de tu vivienda con nuestra metodología boutique.</p>
-<a class="bg-bone-white text-charcoal px-10 py-5 font-label-md text-label-md tracking-widest uppercase hover:bg-terracotta-stone hover:text-on-primary transition-colors duration-300" href="#assessment">Reservar valoración</a>
-</div>
-</section>
-<!-- Footer -->
-<footer aria-label="Footer" class="bg-warm-gray border-t border-charcoal/5">
-<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-desktop py-12 max-w-max-width mx-auto gap-gutter">
-<div class="font-title-lg text-title-lg tracking-widest text-primary">HABITARE &amp; CO</div>
-<div class="flex flex-wrap justify-center gap-8">
-<a class="font-caption text-caption uppercase tracking-widest text-on-surface-variant hover:text-terracotta-stone transition-colors duration-200" href="#">PRIVACY POLICY</a>
-<a class="font-caption text-caption uppercase tracking-widest text-on-surface-variant hover:text-terracotta-stone transition-colors duration-200" href="#">TERMS OF SERVICE</a>
-<a class="font-caption text-caption uppercase tracking-widest text-on-surface-variant hover:text-terracotta-stone transition-colors duration-200" href="#">LEGAL NOTICE</a>
-<a class="font-caption text-caption uppercase tracking-widest text-on-surface-variant hover:text-terracotta-stone transition-colors duration-200" href="#">CONTACT US</a>
-</div>
-<div class="font-body-md text-body-md text-on-background opacity-80 text-sm">
-                © 2024 HABITARE &amp; CO. CURATED REAL ESTATE EXCELLENCE.
+
+<body>
+
+  <!-- ═══ NAV ══════════════════════════════════════════════════════ -->
+  <nav class="nav" id="nav">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#" class="nav-logo">Habitare<span> & Co</span></a>
+        <ul class="nav-links">
+          <li><a href="#servicios" class="active">Servicios</a></li>
+          <li><a href="#proceso">Cómo trabajamos</a></li>
+          <li><a href="#portfolio">Proyectos</a></li>
+          <li><a href="#xenia">Sobre Xenia</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="mailto:info@habitareandco.com" class="nav-phone">✉ info@habitareandco.com</a>
+          <a href="#contacto" class="btn btn-primary" style="height:40px;font-size:12px;padding:0 20px;">Consulta Gratuita</a>
+        </div>
+        <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#servicios">Servicios</a>
+    <a href="#proceso">Cómo trabajamos</a>
+    <a href="#portfolio">Proyectos</a>
+    <a href="#xenia">Sobre Xenia</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#contacto" class="btn btn-primary">Consulta Gratuita</a>
+  </div>
+
+  <!-- ═══ HERO ══════════════════════════════════════════════════════ -->
+  <section class="hero">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-side-line"><span>Barcelona · Diseño · Inmobiliaria</span></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-eyebrow" data-reveal>Diseño de Interiores · Inmobiliaria · Home Staging</div>
+        <h1 data-reveal data-d="1">
+          Tu hogar,<br/>
+          <em>contado con</em><br/>
+          criterio y estilo.
+        </h1>
+        <p class="hero-sub" data-reveal data-d="2">
+          Habitare & Co nace de la convicción de que comprar, vender o
+          transformar un hogar merece mucho más que burocracia y trámites.
+          Merece diseño, estrategia y un acompañamiento humano real.
+        </p>
+        <div class="hero-actions" data-reveal data-d="3">
+          <a href="#contacto" class="btn btn-primary">Quiero mi consulta gratuita</a>
+          <a href="#servicios" class="btn btn-outline-light">Ver servicios ↓</a>
+        </div>
+        <div class="hero-services" data-reveal data-d="4">
+          <div class="hero-service-pill">Gestión Inmobiliaria</div>
+          <div class="hero-service-pill">Home Staging</div>
+          <div class="hero-service-pill">Diseño de Interiores</div>
+          <div class="hero-service-pill">Asesoría de Decoración</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══ TRUST BAR ══════════════════════════════════════════════ -->
+  <div class="trust-bar">
+    <div class="container" style="padding:0">
+      <div class="trust-inner">
+        <div class="trust-item" data-reveal>
+          <span class="trust-icon">🏠</span>
+          <div><strong>Servicio 360°</strong><br/>inmobiliaria + diseño en un solo equipo</div>
+        </div>
+        <div class="trust-item" data-reveal data-d="1">
+          <span class="trust-icon">🎨</span>
+          <div><strong>Enfoque visual</strong><br/>tu propiedad, presentada en su mejor versión</div>
+        </div>
+        <div class="trust-item" data-reveal data-d="2">
+          <span class="trust-icon">🤝</span>
+          <div><strong>Trato personal</strong><br/>Xenia te acompaña desde el día uno</div>
+        </div>
+        <div class="trust-item" data-reveal data-d="3">
+          <span class="trust-icon">📍</span>
+          <div><strong>Barcelona</strong><br/>conocimiento real del mercado local</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ DIFERENCIAL ════════════════════════════════════════════ -->
+  <section class="diferencial">
+    <div class="container">
+      <div class="diferencial-inner">
+        <div class="diferencial-visual" data-reveal="left">
+          <div class="diferencial-visual-inner">🏛</div>
+          <div class="diferencial-badge">
+            <div class="badge-icon">✨</div>
+            <div class="badge-text">
+              <strong>Servicio 360°</strong>
+              <span>diseño + inmobiliaria</span>
             </div>
-</div>
-</footer>
-</body></html>
+          </div>
+          <div class="diferencial-card-float">
+            <span>+100%</span>
+            dedicación a tu proceso
+          </div>
+        </div>
+        <div class="diferencial-text" data-reveal="right">
+          <span class="eyebrow">Nuestra diferencia</span>
+          <h2 class="section-title">
+            Donde el diseño<br/>
+            y la inmobiliaria<br/>
+            <em>se funden.</em>
+          </h2>
+          <p>La mayoría de agencias inmobiliarias venden propiedades como si fueran expedientes. Nosotros sabemos que detrás de cada piso hay una historia, un proyecto de vida y una inversión que merece ser tratada con criterio.</p>
+          <p>Por eso combinamos la intermediación inmobiliaria con el diseño de interiores: para que tu propiedad se venda más rápido, a mejor precio y con una experiencia que recuerdes como positiva.</p>
+          <ul class="diferencial-checks">
+            <li><span class="check-icon">✓</span> Un mismo equipo gestiona la venta y la presentación visual</li>
+            <li><span class="check-icon">✓</span> Estrategia de precio basada en datos reales del mercado barcelonés</li>
+            <li><span class="check-icon">✓</span> Home staging incluido para maximizar el valor percibido</li>
+            <li><span class="check-icon">✓</span> Acompañamiento cercano en cada fase del proceso</li>
+          </ul>
+          <a href="#contacto" class="btn btn-primary">Cuéntanos tu proyecto →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SERVICIOS ══════════════════════════════════════════════ -->
+  <section class="services" id="servicios">
+    <div class="container">
+      <div class="services-header">
+        <span class="eyebrow" data-reveal>Lo que hacemos</span>
+        <h2 class="section-title" data-reveal data-d="1">Un servicio para cada necesidad</h2>
+        <p class="section-sub" data-reveal data-d="2">
+          Tanto si quieres vender, comprar, alquilar o transformar tu hogar,
+          tenemos la combinación de servicios que tu proyecto necesita.
+        </p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-reveal>
+          <div class="service-num">01</div>
+          <div class="service-icon">🏡</div>
+          <h3>Gestión Inmobiliaria</h3>
+          <p>Compramos, vendemos y alquilamos con estrategia. Analizamos el mercado, fijamos el precio correcto y negociamos en tu nombre para que cada transacción sea segura, ágil y al mejor precio posible. Sin sorpresas.</p>
+          <span class="service-link">Saber más →</span>
+        </div>
+        <div class="service-card" data-reveal data-d="1">
+          <div class="service-num">02</div>
+          <div class="service-icon">🪞</div>
+          <h3>Home Staging</h3>
+          <p>Transformamos tu propiedad antes de publicarla. El staging profesional genera una primera impresión irresistible: más visitas, mejores ofertas y menos tiempo en el mercado. Una inversión que siempre se recupera.</p>
+          <span class="service-link">Ver proyectos →</span>
+        </div>
+        <div class="service-card" data-reveal data-d="2">
+          <div class="service-num">03</div>
+          <div class="service-icon">🎨</div>
+          <h3>Diseño de Interiores</h3>
+          <p>Proyectamos espacios funcionales, estéticos y duraderos, alineados con tu personalidad y presupuesto. Desde la distribución hasta el último detalle decorativo. Tu hogar, diseñado para que lo disfrutes de verdad.</p>
+          <span class="service-link">Ver proyectos →</span>
+        </div>
+        <div class="service-card" data-reveal data-d="3">
+          <div class="service-num">04</div>
+          <div class="service-icon">💡</div>
+          <h3>Asesoría de Decoración</h3>
+          <p>¿Acabas de comprar o quieres renovar sin hacer una reforma integral? Te orientamos para tomar decisiones de decoración coherentes, evitar errores costosos y conseguir el resultado que tienes en mente con el presupuesto que tienes.</p>
+          <span class="service-link">Solicitar asesoría →</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROCESO ════════════════════════════════════════════════ -->
+  <section class="process" id="proceso">
+    <div class="container">
+      <div class="process-inner">
+        <div class="process-text" data-reveal="left">
+          <span class="eyebrow">Cómo trabajamos</span>
+          <h2 class="section-title">Un proceso<br/><em>claro y sin sorpresas</em></h2>
+          <p>Sabemos que vender o comprar un hogar puede generar incertidumbre. Por eso hemos diseñado un proceso transparente, con comunicación constante y pasos definidos, para que sepas exactamente en qué punto estás en cada momento.</p>
+          <a href="#contacto" class="btn btn-outline">Empieza ahora →</a>
+        </div>
+        <div class="process-steps" data-reveal="right">
+          <div class="process-step">
+            <div class="step-num-wrap">
+              <div class="step-circle">1</div>
+            </div>
+            <div class="step-content">
+              <h4>Primera consulta gratuita</h4>
+              <p>Nos conocemos, escuchamos tu situación y evaluamos juntos qué combinación de servicios tiene más sentido para tu proyecto. Sin compromiso.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num-wrap">
+              <div class="step-circle">2</div>
+            </div>
+            <div class="step-content">
+              <h4>Valoración y estrategia</h4>
+              <p>Analizamos la propiedad, el mercado y tus objetivos. Diseñamos una estrategia personalizada: precio, timing, staging y canales de difusión.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num-wrap">
+              <div class="step-circle">3</div>
+            </div>
+            <div class="step-content">
+              <h4>Preparación y presentación</h4>
+              <p>Aplicamos el home staging, realizamos la sesión fotográfica profesional y publicamos con copy y visuales pensados para atraer al comprador ideal.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num-wrap">
+              <div class="step-circle">4</div>
+            </div>
+            <div class="step-content">
+              <h4>Visitas, negociación y cierre</h4>
+              <p>Gestionamos las visitas, filtramos compradores serios y negociamos en tu nombre. Coordinamos notaría y documentación hasta el cierre.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num-wrap">
+              <div class="step-circle">5</div>
+            </div>
+            <div class="step-content">
+              <h4>Resultado y seguimiento</h4>
+              <p>Tras el cierre, seguimos disponibles. Si el comprador quiere reformar o decorar su nueva casa, también estamos ahí.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PORTFOLIO ══════════════════════════════════════════════ -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <div class="portfolio-header">
+        <div data-reveal>
+          <span class="eyebrow">Nuestro trabajo</span>
+          <h2 class="section-title">Proyectos recientes</h2>
+        </div>
+        <a href="#contacto" class="btn btn-outline" data-reveal>Ver todos →</a>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-item" data-reveal>
+          <div class="portfolio-item-bg pi1">🏠</div>
+          <div class="portfolio-overlay">
+            <div class="portfolio-label">Piso en Eixample
+              <span>Home staging · Barcelona</span>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item" data-reveal data-d="1">
+          <div class="portfolio-item-bg pi2">🪴</div>
+          <div class="portfolio-overlay">
+            <div class="portfolio-label">Estudio Gràcia
+              <span>Diseño de interiores · Barcelona</span>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item" data-reveal data-d="2">
+          <div class="portfolio-item-bg pi3">🛋</div>
+          <div class="portfolio-overlay">
+            <div class="portfolio-label">Àtic Sant Gervasi
+              <span>Staging + gestión · Barcelona</span>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item" data-reveal data-d="3">
+          <div class="portfolio-item-bg pi4">🚿</div>
+          <div class="portfolio-overlay">
+            <div class="portfolio-label">Baño en Les Corts
+              <span>Reforma + decoración · Barcelona</span>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-item" data-reveal data-d="4">
+          <div class="portfolio-item-bg pi5">🌿</div>
+          <div class="portfolio-overlay">
+            <div class="portfolio-label">Sala de estar Sarrià
+              <span>Asesoría decoración · Barcelona</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ XENIA ══════════════════════════════════════════════════ -->
+  <section class="xenia" id="xenia">
+    <div class="container">
+      <div class="xenia-inner">
+        <div class="xenia-photo" data-reveal="left">
+          👩‍💼
+          <div class="xenia-photo-label">
+            Xenia Pérez
+            <span>Fundadora · Habitare & Co</span>
+          </div>
+        </div>
+        <div class="xenia-content" data-reveal="right">
+          <span class="eyebrow">Quién hay detrás</span>
+          <h2 class="section-title" style="color:#fff">
+            Un proyecto nacido<br/>
+            de la <em>pasión por</em><br/>
+            los espacios.
+          </h2>
+          <p>Soy Xenia, fundadora de Habitare & Co. Llevo años trabajando en la intersección entre el diseño de interiores y el sector inmobiliario, y he llegado a una conclusión: los dos ámbitos son inseparables cuando se trata de ayudar a alguien a vender bien o a crear un hogar que de verdad le pertenezca.</p>
+          <p>Cada cliente que llega a Habitare & Co recibe mi atención personal. No delego lo importante. Me involucro desde la primera llamada hasta la firma final — o hasta que el último cuadro esté colgado en su lugar correcto.</p>
+          <p>Porque un hogar no es solo un lugar donde vivir. Es el espacio que cuenta tu historia.</p>
+          <div class="xenia-signature">
+            Xenia Pérez
+            <span>Fundadora · Habitare & Co · Barcelona</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ STAGING CTA ════════════════════════════════════════════ -->
+  <section class="staging-cta">
+    <div class="container">
+      <div class="staging-inner">
+        <div data-reveal="left">
+          <span class="eyebrow" style="color:var(--primary)">Home Staging profesional</span>
+          <h2>Tu propiedad vendida<br/><em>más rápido</em> y a mejor precio.</h2>
+          <p>El home staging no es decorar por decorar. Es una estrategia visual de venta que genera más visitas, mejores ofertas y reduce el tiempo en el mercado. Una primera impresión bien ejecutada puede marcar la diferencia entre una venta rápida y meses de espera.</p>
+          <div class="staging-stats">
+            <div class="staging-stat">
+              <strong>-30%</strong>
+              <span>tiempo en mercado con staging</span>
+            </div>
+            <div class="staging-stat">
+              <strong>+8%</strong>
+              <span>valor percibido de la propiedad</span>
+            </div>
+          </div>
+        </div>
+        <div class="staging-visual" data-reveal="right">
+          <h4>¿Qué incluye nuestro staging?</h4>
+          <ul class="staging-list">
+            <li>Análisis inicial de la propiedad y puntos de mejora</li>
+            <li>Selección y colocación de mobiliario y accesorios</li>
+            <li>Optimización de iluminación natural y artificial</li>
+            <li>Fotografía profesional post-staging</li>
+            <li>Recomendaciones de pequeñas mejoras de alto impacto</li>
+            <li>Coordinación con el equipo de ventas</li>
+          </ul>
+          <a href="#contacto" class="btn btn-primary">Quiero el staging para mi propiedad</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TESTIMONIOS ════════════════════════════════════════════ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="testimonials-header">
+        <span class="eyebrow" data-reveal>Clientes reales</span>
+        <h2 class="section-title" data-reveal data-d="1">Lo que dicen quienes<br/><em>ya han confiado en Habitare.</em></h2>
+        <p class="section-sub" data-reveal data-d="2">
+          No prometemos lo que no podemos cumplir. Estos son los resultados
+          de personas reales que atravesaron el proceso con nosotros.
+        </p>
+      </div>
+      <div class="t-grid">
+        <div class="t-card" data-reveal>
+          <div class="t-quote">"</div>
+          <div class="t-stars">
+            <span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span>
+          </div>
+          <p>La experiencia fue increíble de principio a fin. Xenia nos transmitió una confianza absoluta desde el primer día. La atención al detalle, la comunicación constante y el resultado final superaron todo lo que esperábamos.</p>
+          <div class="t-author">
+            <div class="t-avatar">IV</div>
+            <div class="t-info">
+              <strong>Iván G.</strong>
+              <span>Vendedor · Eixample, Barcelona</span>
+            </div>
+          </div>
+        </div>
+        <div class="t-card" data-reveal data-d="2">
+          <div class="t-quote">"</div>
+          <div class="t-stars">
+            <span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span>
+          </div>
+          <p>El trato fue cercano y natural desde el primer momento. Xenia siempre estuvo disponible para resolver cualquier duda. Nunca sentí que era "un cliente más". Me sentí acompañado de verdad durante todo el proceso de venta.</p>
+          <div class="t-author">
+            <div class="t-avatar">AN</div>
+            <div class="t-info">
+              <strong>Andrés M.</strong>
+              <span>Vendedor · Gràcia, Barcelona</span>
+            </div>
+          </div>
+        </div>
+        <div class="t-card" data-reveal data-d="3">
+          <div class="t-quote">"</div>
+          <div class="t-stars">
+            <span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span><span class="t-star">★</span>
+          </div>
+          <p>Buscaba piso y Xenia se implicó desde el primer día como si fuera su propia búsqueda. Entendió perfectamente lo que necesitaba y no perdimos el tiempo con visitas que no tenían sentido. Encontré el piso ideal.</p>
+          <div class="t-author">
+            <div class="t-avatar">MC</div>
+            <div class="t-info">
+              <strong>Marc C.</strong>
+              <span>Comprador · Sant Gervasi, Barcelona</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FAQ ════════════════════════════════════════════════════ -->
+  <section class="faq">
+    <div class="container">
+      <div class="faq-inner">
+        <div class="faq-side" data-reveal="left">
+          <span class="eyebrow">Resolvemos tus dudas</span>
+          <h2 class="section-title">Preguntas<br/><em>frecuentes</em></h2>
+          <p>Entendemos que el proceso de venta o transformación de un hogar genera muchas preguntas. Aquí resolvemos las más comunes. Si la tuya no está, llámanos.</p>
+          <a href="mailto:info@habitareandco.com" class="btn btn-outline">Preguntarnos directamente →</a>
+        </div>
+        <div class="faq-list" data-reveal="right">
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              ¿La primera consulta tiene algún coste?
+              <div class="faq-arrow">↓</div>
+            </div>
+            <div class="faq-a">
+              <div class="faq-a-inner">No. La primera consulta es completamente gratuita y sin compromiso. Es una conversación para conocernos, entender tu situación y ver juntos qué servicios tienen más sentido para ti.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              ¿Puedo contratar solo el home staging sin el servicio inmobiliario?
+              <div class="faq-arrow">↓</div>
+            </div>
+            <div class="faq-a">
+              <div class="faq-a-inner">Sí. Todos nuestros servicios se pueden contratar de forma independiente. Puedes necesitar solo la asesoría de decoración, solo el diseño de interiores, o solo el staging para una propiedad que ya tienes en venta con otra agencia.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              ¿En qué zonas de Barcelona trabajáis?
+              <div class="faq-arrow">↓</div>
+            </div>
+            <div class="faq-a">
+              <div class="faq-a-inner">Trabajamos principalmente en Barcelona ciudad y su área metropolitana. Si tu propiedad está en otra zona, consúltanos igualmente: analizamos cada caso de forma individual.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              ¿Cuánto tiempo suele durar un proceso de venta con vosotros?
+              <div class="faq-arrow">↓</div>
+            </div>
+            <div class="faq-a">
+              <div class="faq-a-inner">Depende de la propiedad, el precio y el mercado en cada momento. Lo que podemos afirmar es que con nuestra estrategia de staging y marketing, los tiempos se reducen significativamente respecto a la media. Te daremos una estimación real en la primera consulta.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              ¿El diseño de interiores solo es para viviendas de lujo?
+              <div class="faq-arrow">↓</div>
+            </div>
+            <div class="faq-a">
+              <div class="faq-a-inner">Para nada. Trabajamos con presupuestos muy distintos y siempre buscamos el máximo impacto dentro de tus posibilidades. Un buen diseño de interiores no es caro: es saber dónde invertir y dónde no hace falta.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q" onclick="toggleFaq(this)">
+              ¿Cómo puedo empezar a trabajar con Habitare & Co?
+              <div class="faq-arrow">↓</div>
+            </div>
+            <div class="faq-a">
+              <div class="faq-a-inner">Muy fácil: rellena el formulario de contacto, escríbenos a info@habitareandco.com o contáctanos por Instagram (@habitareandco). Respondemos en menos de 24h y organizamos la primera consulta gratuita.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ LEAD MAGNET + CONTACTO ════════════════════════════════ -->
+  <section class="lead" id="contacto">
+    <div class="container">
+      <div class="lead-inner">
+        <div class="lead-left" data-reveal="left">
+          <span class="eyebrow">Hablemos</span>
+          <h2 class="section-title">
+            Cuéntanos<br/>
+            tu proyecto.<br/>
+            <em>Te escuchamos.</em>
+          </h2>
+          <p>La primera consulta es gratuita y sin compromiso. Analizamos tu situación juntos y te decimos, con honestidad, qué podemos hacer por ti y cómo.</p>
+          <ul class="lead-bullets">
+            <li>Respuesta garantizada en menos de 24h</li>
+            <li>Primera visita o videollamada sin coste</li>
+            <li>Sin presión ni compromisos previos</li>
+            <li>Trato directo con Xenia desde el primer momento</li>
+          </ul>
+          <div style="margin-top:28px;display:flex;flex-direction:column;gap:10px;">
+            <a href="mailto:info@habitareandco.com" style="font-size:14px;color:var(--text);display:flex;align-items:center;gap:8px;">✉ info@habitareandco.com</a>
+            <a href="https://www.instagram.com/habitareandco" style="font-size:14px;color:var(--text);display:flex;align-items:center;gap:8px;">📸 @habitareandco</a>
+            <span style="font-size:14px;color:var(--text);display:flex;align-items:center;gap:8px;">📍 Barcelona</span>
+          </div>
+        </div>
+        <div class="lead-form" data-reveal="right">
+          <h3>Primera consulta gratuita</h3>
+          <p>Cuéntanos tu situación y te contactamos en menos de 24h.</p>
+          <div class="form-field">
+            <label>Nombre</label>
+            <input type="text" placeholder="¿Cómo te llamas?" />
+          </div>
+          <div class="form-field">
+            <label>Email</label>
+            <input type="email" placeholder="tu@correo.com" />
+          </div>
+          <div class="form-field">
+            <label>Teléfono</label>
+            <input type="tel" placeholder="+34 6XX XXX XXX" />
+          </div>
+          <div class="form-field">
+            <label>¿Qué necesitas?</label>
+            <select>
+              <option value="" disabled selected>Selecciona un servicio</option>
+              <option>Quiero vender mi propiedad</option>
+              <option>Quiero comprar o alquilar</option>
+              <option>Necesito home staging</option>
+              <option>Quiero diseño de interiores</option>
+              <option>Asesoría de decoración</option>
+              <option>No sé aún, quiero orientación</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label>Cuéntame más (opcional)</label>
+            <textarea rows="3" placeholder="Cualquier detalle que quieras añadir sobre tu proyecto..."></textarea>
+          </div>
+          <a href="#" class="btn btn-primary">Enviar y reservar consulta →</a>
+          <p class="form-disclaimer">🔒 Tus datos son confidenciales. Nunca los compartimos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CTA FINAL ══════════════════════════════════════════════ -->
+  <section class="cta-final">
+    <div class="container">
+      <div class="cta-final-content">
+        <h2 data-reveal>
+          Un hogar no es<br/>
+          solo un lugar donde vivir.<br/>
+          <em>Es el espacio que te define.</em>
+        </h2>
+        <p data-reveal data-d="1">
+          Hagamos juntos que ese espacio cuente exactamente lo que quieres contar.
+          Primera consulta gratuita. Sin compromiso. Con toda nuestra atención.
+        </p>
+        <div class="cta-actions" data-reveal data-d="2">
+          <a href="#contacto" class="btn btn-white">Reservar consulta gratuita</a>
+          <a href="https://www.instagram.com/habitareandco" class="btn btn-outline-light">📸 Ver nuestros proyectos</a>
+        </div>
+        <p class="cta-note" data-reveal data-d="3">Sin coste · Respuesta en &lt;24h · Trato personal con Xenia</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ══════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">Habitare<span> & Co</span></div>
+          <p>Donde el diseño de interiores y la intermediación inmobiliaria se fusionan para ofrecerte un servicio 360°.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/habitareandco" class="social-btn">📸</a>
+            <a href="mailto:info@habitareandco.com" class="social-btn">✉</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Servicios</h5>
+          <ul>
+            <li><a href="#servicios">Gestión Inmobiliaria</a></li>
+            <li><a href="#servicios">Home Staging</a></li>
+            <li><a href="#servicios">Diseño de Interiores</a></li>
+            <li><a href="#servicios">Asesoría Decoración</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Empresa</h5>
+          <ul>
+            <li><a href="#xenia">Sobre Xenia</a></li>
+            <li><a href="#portfolio">Proyectos</a></li>
+            <li><a href="#testimonials">Testimonios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact">
+          <h5>Contacto</h5>
+          <ul>
+            <li>📍 Barcelona</li>
+            <li>✉ info@habitareandco.com</li>
+            <li>📸 @habitareandco</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2024 Habitare & Co · Diseño de Interiores e Inmobiliaria · Barcelona</span>
+        <span>Diseñado con intención para Xenia Pérez</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a href="https://wa.me/34600000000" class="whatsapp-float" target="_blank" title="Escríbenos por WhatsApp">
+    <div class="whatsapp-pulse"></div>
+    💬
+  </a>
+
+  <!-- ═══ JS ══════════════════════════════════════════════════════ -->
+  <script>
+    // ── Nav scroll ──
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 40);
+    }, { passive: true });
+
+    // ── Mobile menu ──
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+    document.querySelectorAll('.mobile-menu a').forEach(a => {
+      a.addEventListener('click', () => document.getElementById('mobileMenu').classList.remove('open'));
+    });
+
+    // ── Hero zoom ──
+    window.addEventListener('load', () => {
+      document.getElementById('heroBg').classList.add('loaded');
+    });
+
+    // ── Parallax hero ──
+    const heroBg = document.getElementById('heroBg');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY < window.innerHeight) {
+        heroBg.style.transform = `translateY(${window.scrollY * 0.28}px) scale(1)`;
+      }
+    }, { passive: true });
+
+    // ── Scroll reveal ──
+    const revealObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); revealObs.unobserve(e.target); }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -32px 0px' });
+    document.querySelectorAll('[data-reveal]').forEach(el => revealObs.observe(el));
+
+    // ── Active nav on scroll ──
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a');
+    const secObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+        }
+      });
+    }, { threshold: 0.35 });
+    sections.forEach(s => secObs.observe(s));
+
+    // ── FAQ accordion ──
+    function toggleFaq(el) {
+      const item = el.parentElement;
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    }
+
+    // ── Portfolio item hover tilt (subtle) ──
+    document.querySelectorAll('.portfolio-item').forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        const r = card.getBoundingClientRect();
+        const x = ((e.clientX - r.left) / r.width - .5) * 6;
+        const y = ((e.clientY - r.top)  / r.height - .5) * 6;
+        card.style.transform = `perspective(600px) rotateX(${-y}deg) rotateY(${x}deg) scale(1.02)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = '';
+      });
+    });
+  </script>
+
+</body>
+</html>
